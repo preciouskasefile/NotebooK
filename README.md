@@ -1,7 +1,8 @@
-# Tauri + Vanilla
+Simple notebook tool for reminders, quick notes and tasks to procrastinate.
 
-This template should help get you started developing with Tauri in vanilla HTML, CSS and Javascript.
+This tool was made to help me learn tauri, and application development with rust.
+This is a memory safe note taking tool, that saves upon closing, and reopens with your previous data.
 
-## Recommended IDE Setup
+Through making this, I learnt how to practically make a "web" frontend and rust backend communicate, to make a unified app.
 
-- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
+In the future I will be using tauri for more tools.

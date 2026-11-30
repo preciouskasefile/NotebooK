@@ -1,0 +1,149 @@
+:root {
+  --bg: #121214;
+  --surface: #1c1c1f;
+  --surface-hover: #252529;
+  --border: #2e2e33;
+  --text-primary: #ededef;
+  --text-muted: #8e8e93;
+  --accent: #e4e4e7;
+  --accent-text: #121214;
+  --danger: #f87171;
+  --radius: 8px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", sans-serif;
+  background-color: var(--bg);
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 4.5rem 1.5rem;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1 {
+  font-size: 1.75rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  color: var(--text-muted);
+  font-size: 0.925rem;
+  text-align: center;
+  margin-bottom: 2.25rem;
+}
+
+/* Input + Add button row */
+form, .row, .input-group {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 520px;
+  margin-bottom: 2rem;
+}
+
+input {
+  flex: 1;
+  background-color: var(--surface);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.7rem 1rem;
+  font-size: 0.95rem;
+  outline: none;
+  margin-right: 0.5rem; /* Fallback gap if input/button aren't inside a flex wrapper */
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+input::placeholder {
+  color: var(--text-muted);
+}
+
+input:focus {
+  border-color: #52525b;
+  background-color: var(--surface-hover);
+}
+
+button {
+  background-color: var(--accent);
+  color: var(--accent-text);
+  border: none;
+  border-radius: var(--radius);
+  padding: 0.7rem 1.25rem;
+  font-size: 0.925rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.15s ease, transform 0.1s ease;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Notes list */
+ul {
+  list-style: none;
+  width: 100%;
+  max-width: 520px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem; /* Vertical breathing room between notes */
+  margin-top: 1.5rem;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.25rem; /* Minimum distance between note text and 'x' button */
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 0.85rem 1.15rem;
+  font-size: 0.95rem;
+  transition: background-color 0.15s ease;
+}
+
+li:hover {
+  background-color: var(--surface-hover);
+}
+
+/* Delete 'x' button inside each note */
+li button {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid transparent;
+  padding: 0.35rem 0.65rem;
+  font-size: 0.9rem;
+  line-height: 1;
+  border-radius: 6px;
+  margin-left: auto;
+}
+
+li button:hover {
+  background-color: rgba(248, 113, 113, 0.12);
+  border-color: rgba(248, 113, 113, 0.25);
+  color: var(--danger);
+  opacity: 1;
+}
+
+#error {
+  color: rgb(206, 62, 62);
+}

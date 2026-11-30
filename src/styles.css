@@ -147,3 +147,10 @@ li button:hover {
 #error {
   color: rgb(206, 62, 62);
 }
+
+#logo {
+  width: 1.3rem;
+  height: 1.2rem;
+  margin-right: 0.1rem;
+  filter: invert(1);
+}
